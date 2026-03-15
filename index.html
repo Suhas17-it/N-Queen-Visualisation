@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N-Queens Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>N-Queens Visualizer</h1>
+            <p class="subtitle">Place N queens on the board so that no two queens threaten each other.</p>
+        </header>
+
+        <div class="controls">
+            <label for="grid-size">Grid Size (N):</label>
+            <select id="grid-size">
+                <option value="4">4 x 4</option>
+                <option value="5">5 x 5</option>
+                <option value="6">6 x 6</option>
+                <option value="7">7 x 7</option>
+                <option value="8" selected>8 x 8</option>
+            </select>
+            <button id="reset-btn" class="btn">Reset Board</button>
+        </div>
+
+        <div class="status-container">
+            <p id="status-message">Queens placed: <span id="queen-count">0</span> / <span id="total-queens">8</span></p>
+        </div>
+
+        <div class="board-container">
+            <div id="board" class="board"></div>
+        </div>
+        
+        <div id="win-overlay" class="overlay hidden">
+            <div class="overlay-content">
+                <h2>Congratulations!</h2>
+                <p>You have successfully placed all <span id="win-n">8</span> queens!</p>
+                <button id="play-again-btn" class="btn primary-btn">Play Again</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
